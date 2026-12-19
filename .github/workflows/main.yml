@@ -4,6 +4,12 @@ jobs:
   Testing:
     runs-on: ubuntu-latest
     steps:
-      - name: Testing workflow
-        run: echo "Workflow Check"
+      - name: Code checkout
+        uses: actions/checkout@v3
+
+      - name: Maven Test
+        run: mvn test
+
+      - name: Checkstyle
+        run: mvn checkstyle:check
      
