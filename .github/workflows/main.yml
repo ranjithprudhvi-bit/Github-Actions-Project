@@ -20,7 +20,7 @@ jobs:
           java-version: '21'
 
       - name: Setup Sonarqube
-        uses: warchant/setup-sonar-scanner@v7
+        uses: SonarSource/sonarqube-scan-action@master
 
       - name: Sonarqube Scan
         run: |
