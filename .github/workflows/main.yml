@@ -43,8 +43,9 @@ jobs:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}   
           
   BUILD_AND_PUBLISH:
-    needs: Testing
-    runs-on: ubuntu-latest
+     - name: Build and Publish Docker Image
+       needs: Testing
+       runs-on: ubuntu-latest
     steps:
       - name: Code checkout
         uses: actions/checkout@v3
