@@ -11,5 +11,5 @@ jobs:
         run: mvn test
 
       - name: Checkstyle
-        run: mvn checkstyle:check
+        run: mvn checkstyle:checkstyle
      
