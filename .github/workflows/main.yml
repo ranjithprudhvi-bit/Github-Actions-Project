@@ -43,7 +43,7 @@ jobs:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}   
           
   BUILD_AND_PUBLISH:
-     - name: Build and Publish Docker Image
+     - name: Build and Publish Docker Image to ECR
        needs: Testing
        runs-on: ubuntu-latest
     steps:
