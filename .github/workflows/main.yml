@@ -33,7 +33,7 @@ jobs:
             -Dsonar.jacoco.reportPaths=target/jacoco.exec
             -Dsonar.java.checkstyle.reportPaths=target/checkstyle-result.xml
             -Dsonar.java.binaries=target/test-classes/com/visualpathit/account
-      
+      # Adding Quality gate check to ensure that the code meets the quality standards set in SonarQube
       - name: SonarQube Quality Gate Check
         uses: SonarSource/sonarqube-quality-gate-action@master
         env:
